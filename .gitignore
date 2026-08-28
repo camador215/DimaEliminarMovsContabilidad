@@ -20,6 +20,10 @@ rad.json
 *.bclicense
 *.flf
 #Test results file
+<<<<<<< HEAD
 TestResults.xml
 #Launch
 launch.json
+=======
+TestResults.xml
+>>>>>>> 12ff649a8c469fbdee097dfaa2cd8f6c0dd30bfd
