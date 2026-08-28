@@ -1,10 +1,10 @@
 {
     "id": "83f7c7aa-a670-4628-9618-64a7fcbf2185",
-    "name": "GeneratedProject1",
+    "name": "DIMA_EliminarMovsContabilidad",
     "publisher": "Default Publisher",
     "version": "1.0.0.0",
-    "brief": "",
-    "description": "",
+    "brief": "Eliminar Movimientos Contables",
+    "description": "Permite eliminar permanentemente los movimientos contables seleccionados. Esta acción no se puede deshacer.",
     "privacyStatement": "",
     "EULA": "",
     "help": "",
